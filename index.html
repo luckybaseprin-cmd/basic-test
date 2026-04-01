@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lucky Studios - Agencia Digital Creativa especializada en experiencias web de alto nivel.">
+    <title>Lucky Studios | Agencia Digital</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+
+    <!-- Mouse Follower Element -->
+    <div class="cursor-glow"></div>
+
+    <!-- Sticky Header -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#" class="logo">LUCKY<span>.</span></a>
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="#about" class="nav-link">Nosotros</a></li>
+                    <li><a href="#services" class="nav-link">Servicios</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portafolio</a></li>
+                    <li><a href="#contact" class="nav-link btn-primary-outline">Contacto</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-btn" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- SECCIÓN 1: Hero -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <div class="badge fade-up">Nueva Era Digital</div>
+                <h1 class="hero-title fade-up align-delay-1">Diseñamos el <br> <span class="text-gradient">Futuro</span> de tu Marca</h1>
+                <p class="hero-subtitle fade-up align-delay-2">Creamos experiencias digitales inmersivas que cautivan, convierten y posicionan a tu negocio en el siguiente nivel tecnológico.</p>
+                <div class="hero-actions fade-up align-delay-3">
+                    <a href="#contact" class="btn btn-primary">Empieza Ahora <span class="arrow">→</span></a>
+                    <button id="startTourBtn" class="btn btn-secondary">Inicia tu Tour "Plan Basic"</button>
+                </div>
+            </div>
+            
+            <!-- Let's add an abstract decoration inside hero -->
+            <div class="hero-decoration">
+                <div class="glass-card abstract-card-1"></div>
+                <div class="glass-card abstract-card-2"></div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: About Us -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="container section-grid">
+                <div class="about-text">
+                    <h2 class="section-title">Revolucionando el Paradigma <span class="text-highlight">Estético</span></h2>
+                    <p>En Lucky, no solo hacemos páginas web. Arquitectamos ecosistemas digitales donde el diseño excepcional se une con una ingeniería de vanguardia.</p>
+                    <p>Nuestra filosofía se basa en el minimalismo funcional: cada pixel, cada animación y cada línea de código existe para elevar la percepción de tu marca y maximizar la conversión en todos los dispositivos.</p>
+                    
+                    <div class="stats-container">
+                        <div class="stat-item">
+                            <span class="stat-number">+120</span>
+                            <span class="stat-label">Proyectos Exitosos</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">99%</span>
+                            <span class="stat-label">Satisfacción</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Future image container -->
+                <div class="about-image-wrapper glass-panel">
+                     <div class="fake-code-block">
+                         <code>const vision = () => "Innovación sin límites";</code>
+                         <code>function createFuture(brand) {</code>
+                         <code>  return new Experience(brand);</code>
+                         <code>}</code>
+                     </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: Services -->
+        <section id="services" class="services-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-title text-center">Nuestra Experiencia</h2>
+                <div class="services-grid">
+                    
+                    <div class="service-card glass-panel interactive-hover">
+                        <div class="service-icon">✦</div>
+                        <h3>Desarrollo Web Premium</h3>
+                        <p>Sitios web corporativos y agencias, altamente optimizados con animaciones fluidas, arquitectura modular y SEO técnico de vanguardia.</p>
+                    </div>
+
+                    <div class="service-card glass-panel interactive-hover">
+                        <div class="service-icon">❖</div>
+                        <h3>Diseño UX/UI</h3>
+                        <p>Interfaces intuitivas centradas en el usuario. Creamos sistemas de diseño escalables que facilitan la navegación y mejoran las conversiones.</p>
+                    </div>
+
+                    <div class="service-card glass-panel interactive-hover">
+                        <div class="service-icon">✺</div>
+                        <h3>E-Commerce Escalable</h3>
+                        <p>Plataformas de venta online de alto rendimiento. Experiencias de compra fluidas integradas con las mejores pasarelas de pago modernas.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 4: Portfolio -->
+        <section id="portfolio" class="portfolio-section scroll-reveal">
+            <div class="container">
+                <div class="section-header-row">
+                    <h2 class="section-title">Trabajos Recientes</h2>
+                    <a href="#" class="view-all-link">Ver todo el portafolio ↗</a>
+                </div>
+                
+                <div class="portfolio-grid">
+                    <!-- Project 1 -->
+                    <div class="portfolio-item glass-panel">
+                        <div class="portfolio-image placeholder-img-1"></div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-category">Fintech / Web App</span>
+                            <h3>Nexus Banking Interface</h3>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="portfolio-item glass-panel">
+                        <div class="portfolio-image placeholder-img-2"></div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-category">Ecommerce / Moda</span>
+                            <h3>Aura Luxury</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 5: Contact (Captación de Leads) -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="container contact-grid">
+                <div class="contact-info">
+                    <h2 class="section-title">¿Listo para escalar al <span class="text-gradient">siguiente nivel?</span></h2>
+                    <p>Déjanos tus datos y el equipo técnico de Lucky se pondrá en contacto contigo en menos de 24 horas para analizar tu proyecto sin compromiso.</p>
+                    <ul class="contact-list">
+                        <li><span>✉</span> hello@luckystudios.com</li>
+                        <li><span>☏</span> +34 900 123 456</li>
+                        <li><span>⚲</span> Madrid, Tech Hub</li>
+                    </ul>
+                </div>
+
+                <div class="contact-form-wrapper glass-panel">
+                    <form id="leadForm" class="contact-form" novalidate>
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required placeholder=" ">
+                            <label for="name">Nombre Completo</label>
+                            <span class="error-msg">Por favor, ingresa tu nombre</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required placeholder=" ">
+                            <label for="email">Correo Electrónico</label>
+                            <span class="error-msg">Ingresa un email válido</span>
+                        </div>
+
+                        <div class="form-group">
+                            <select id="interest" name="interest" required>
+                                <option value="" disabled selected>Selecciona tu interés principal</option>
+                                <option value="web">Desarrollo Web</option>
+                                <option value="ux">Diseño UX/UI</option>
+                                <option value="ecommerce">E-commerce</option>
+                                <option value="other">Otro / Consultoría</option>
+                            </select>
+                            <span class="error-msg">Selecciona una opción</span>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="4" required placeholder=" "></textarea>
+                            <label for="message">Detalles del Proyecto</label>
+                            <span class="error-msg">Este campo es obligatorio</span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            <span class="btn-text">Enviar Solicitud</span>
+                            <span class="btn-loader"></span>
+                        </button>
+                    </form>
+                    
+                    <!-- Form Success Message -->
+                    <div id="formSuccess" class="form-success hidden">
+                        <div class="success-icon">✓</div>
+                        <h3>¡Mensaje Recibido!</h3>
+                        <p>Hemos procesado tu solicitud con éxito. Un especialista de nuestro equipo te contactará en breve.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">LUCKY<span>.</span></a>
+                <p>Ingeniería y diseño digital en su máxima expresión.</p>
+            </div>
+            <div class="footer-links">
+                <span>© 2026 Lucky Studios. Todos los derechos reservados.</span>
+                <div class="social-links">
+                    <a href="#">Twitter</a>
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Dribbble</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Tour Overlay and Tooltip -->
+    <div id="tourOverlay" class="tour-overlay hidden"></div>
+    <div id="tourTooltip" class="tour-tooltip hidden glass-panel">
+        <h3 id="tourTitle" class="tour-title"></h3>
+        <p id="tourText" class="tour-text"></p>
+        <div class="tour-controls">
+            <button id="tourPrevBtn" class="btn-tour-nav" disabled>Atrás</button>
+            <div class="tour-dots" id="tourDots"></div>
+            <button id="tourNextBtn" class="btn-tour-nav">Siguiente</button>
+        </div>
+        <button id="tourCloseBtn" class="btn-tour-close" aria-label="Cerrar tour">&times;</button>
+    </div>
+
+    <!-- Main JS -->
+    <script src="./js/app.js"></script>
+</body>
+</html>
